@@ -202,6 +202,111 @@ body {
   padding-block: 32px;
 }
 
+.aprender-sinais{
+  background-color: #263E91;
+  display: flex;
+  flex-direction: column;
+  font-family:Open Sans, system-ui, sans-serif;
+  justify-content: center;
+
+  margin-top: 80px;
+  padding-block: 40px;
+}
+
+.container-aprender-sinais {
+}
+ .titulo-aprender-sinais{
+  font-size: 46px;
+  font-weight: 700;
+  margin-top: 20px;
+  color: #FFFFFF;
+  align-items: start;
+  margin-bottom:27px;
+
+}
+.descricao-aprender-sinais{
+  color: #E1ECE4;
+  font-size: 17px;
+    align-items: start;
+   margin-top: 0;
+
+}
+
+.cards-grid{
+  display: grid;
+  gap: 44px;
+  margin-top: 52px;
+  align-items: start;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 340px));
+  
+}
+.card {
+  background-color: whitesmoke;
+  display: flex;
+  flex-direction: column;
+  border-radius: 8px;
+  overflow: hidden;
+  width: 350px;
+  height: 100%;
+  border: 1px solid rgb(156 209 186 / 24%);
+}
+.card-img{
+  width: 350px;
+  height: auto;
+  border-radius: 8px 8px 8px 8px;
+  border-bottom: 1px solid rgb(0, 0, 0);
+}
+
+.card-body{
+  color: #000000;
+  padding: 12px;
+   flex-direction: column;
+  flex: 1;
+}
+.card-title{
+  font-size:  19px;
+  margin:0px;
+}
+.card-text{
+  font-size:  15.2px;
+  margin: 12px 0 24px;
+}
+.card-btn{
+  text-decoration: none;
+  display: inline-block;
+  color:#0C251E;
+  font-weight: 700;
+  font-family:Open Sans, system-ui, sans-serif;
+  border-bottom: 2px solid #0C251E;
+  font-size: 14px;
+    margin-top: auto;
+
+}
+
+.card-btn:hover
+ {
+  color: black;
+   transform: translate( 4px);
+    transition: transform 0.3s ease;
+
+}
+
+.seta {
+  transition: transform 0.3s ease;
+  display: inline-block;
+  font-size: 30px;
+  color: black;
+  font-weight: bold;
+  display: inline-block;
+  transform: translateY(4px);
+}
+
+.card-btn:hover .seta {
+  transform: translate(5px, 4px);
+    transition: transform 0.3s ease;
+
+}
+
 @media (max-width: 1000px) {
   .cabecalho-conteudo {
     grid-template-columns: minmax(0, 1fr);
